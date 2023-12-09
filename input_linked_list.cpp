@@ -11,7 +11,7 @@ class Node
         this->next=NULL;
     }
 };
-
+ 
 // insert at tail
 void insert_at_tail(Node *&head, int v)
 {
